@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miss Eco-Culture International 2026</title>
+<meta name="claude:search" content="Beauty pageant app with 195 contestants, free daily voting, leaderboard, 2025 Hall of Fame and mock ticket RSVP for the 3 March 2027 Grand Finale. Emerald and champagne gold luxury style.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.26.4/babel.min.js"></script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:#070908;color:#FAF9F6;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15}
+.g{background:rgba(6,35,27,.6);backdrop-filter:blur(12px);border:1px solid rgba(212,175,55,.3)}
+.b{border:1px solid #D4AF37;border-radius:99px;padding:.5rem 1.1rem;font-weight:600;color:#F3E5AB;transition:.2s}
+.b:hover,.on{background:#D4AF37;color:#06231B}
+.b:disabled{opacity:.4}
+input,select{width:100%;background:#070908;border:1px solid rgba(212,175,55,.4);border-radius:10px;padding:.65rem}
+:focus-visible{outline:2px solid #F3E5AB}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hc{filter:contrast(1.35)}
+html.light{color-scheme:light}html.light body{background:#FAF9F6;color:#06231B}html.light .g{background:rgba(255,255,255,.92)}html.light input,html.light select{background:#fff}
+html.light [class*="text-[#F3E5AB]"],html.light [class*="text-[#D4AF37]"],html.light .b{color:#6f5610}html.light .b.on,html.light .b:hover{color:#06231B}
+html.light header{color:#FAF9F6}html.light header .g{background:rgba(6,35,27,.6)}html.light header [class*="text-["]{color:#F3E5AB}html.light header .b:not(.on):not(:hover){color:#F3E5AB}
+.av{color:#FAF9F6}
+.ft{background:#06231B;color:#fff;font-family:"Cormorant Garamond","Times New Roman",serif}
+.ft .ft-gold{color:#C9B37E}.ft h3 b{color:#F3E5AB}.ft a:hover{color:#F3E5AB}
+.ft-btn{background:#857C55;color:#fff;border:1px solid #F3E5AB;padding:.8rem 2.8rem;font-size:1.3rem}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" data-presets="react">
+const {useState,useEffect,useRef}=React;
+const RAW={
+"Asia":"Armenia:Anahit Petrosyan;Azerbaijan:Leyla Mammadova;Bahrain:Noor Al Khalifa;Bangladesh:Ayesha Rahman;Bhutan:Tashi Choden;Brunei:Nur Afiqah;Cambodia:Sreyneang Sok;China:Li Xinyue;Cyprus:Elena Christou;Georgia:Nino Beridze;India:Ananya Sharma;Indonesia:Putri Maharani;Iran:Darya Farahani;Iraq:Zainab Hassan;Israel:Noa Cohen;Japan:Aiko Tanaka;Jordan:Lina Haddad;Kazakhstan:Aigerim Nur;Kuwait:Dana Al Sabah;Kyrgyzstan:Aisuluu Bekova;Laos:Kanya Phommasone;Lebanon:Maya Khoury;Malaysia:Nur Alya Hassan;Maldives:Aminath Shifa;Mongolia:Enkhjin Bat;Myanmar:Thiri Aung;Nepal:Prakriti Shrestha;North Korea:Kim Hye-rin;Oman:Amna Al Balushi;Pakistan:Mahnoor Khan;Palestine:Leen Khalil;Philippines:Isabella Cruz;Qatar:Reem Al Thani;Saudi Arabia:Layan Al Saud;Singapore:Chloe Lim;South Korea:Kim Seo-yun;Sri Lanka:Anjali Perera;Syria:Yasmin Darwish;Taiwan:Lin Yu-ting;Tajikistan:Madina Sharipova;Thailand:Arisa Chaiyaporn;Timor-Leste:Maria da Costa;Turkey:Defne Yilmaz;Turkmenistan:Ayna Berdimuhamedova;United Arab Emirates:Alya Al Mansoori;Uzbekistan:Madina Karimova;Vietnam:Nguyễn Lê Anh Thư;Yemen:Balqis Al-Hakimi",
+"Europe":"Albania:Elira Hoxha;Andorra:Martina Pujol;Austria:Sophie Gruber;Belarus:Anastasia Kovalenko;Belgium:Camille Dubois;Bosnia and Herzegovina:Lejla Hadzic;Bulgaria:Viktoria Ivanova;Croatia:Mia Kovacic;Czechia:Tereza Novak;Denmark:Freja Andersen;Estonia:Liisa Tamm;Finland:Emilia Virtanen;France:Amélie Laurent;Germany:Charlotte Weber;Greece:Eleni Papadopoulos;Hungary:Eszter Nagy;Iceland:Katrin Olafsdottir;Ireland:Aoife Murphy;Italy:Sofia Romano;Latvia:Anete Ozola;Liechtenstein:Lena Vogt;Lithuania:Gabija Petrauskaite;Luxembourg:Emma Schmit;Malta:Nicole Camilleri;Moldova:Ana Rusu;Monaco:Victoria Laurent;Montenegro:Milica Vukovic;Netherlands:Fleur de Vries;North Macedonia:Elena Stojanovska;Norway:Ingrid Hansen;Poland:Aleksandra Kowalska;Portugal:Beatriz Costa;Romania:Ioana Popescu;Russia:Anastasia Volkova;San Marino:Giulia Rossi;Serbia:Milena Jovanovic;Slovakia:Natalia Horvath;Slovenia:Nika Kranjc;Spain:Lucia Fernandez;Sweden:Elsa Lindberg;Switzerland:Amelie Meier;Ukraine:Anastasiia Shevchenko;United Kingdom:Olivia Williams;Vatican City:Isabella Moretti",
+"Africa":"Algeria:Yasmine Benali;Angola:Mariana dos Santos;Benin:Afi Adjovi;Botswana:Naledi Kgosidintsi;Burkina Faso:Awa Traore;Burundi:Gloria Niyonzima;Cabo Verde:Sofia Monteiro;Cameroon:Danielle Mbianda;Central African Republic:Grace Yambaye;Chad:Mariam Mahamat;Comoros:Nassima Said;Republic of the Congo:Ornella Mavoungou;Democratic Republic of the Congo:Mireille Kabeya;Côte d'Ivoire:Aïcha Kouassi;Djibouti:Hawa Aden;Egypt:Farida Hassan;Equatorial Guinea:Carla Nsue;Eritrea:Selam Tesfay;Eswatini:Lindiwe Dlamini;Ethiopia:Bethlehem Tadesse;Gabon:Mireille Obame;Gambia:Fatou Jallow;Ghana:Akosua Mensah;Guinea:Mariama Diallo;Guinea-Bissau:Edna Gomes;Kenya:Wanjiku Mwangi;Lesotho:Palesa Mokoena;Liberia:Victoria Johnson;Libya:Salma El-Masri;Madagascar:Hanitra Rakoto;Malawi:Thoko Banda;Mali:Aminata Coulibaly;Mauritania:Mariem Ould Ahmed;Mauritius:Anisha Ramtohul;Morocco:Salma El Idrissi;Mozambique:Celina Mucavele;Namibia:Amara Shilongo;Niger:Zara Abdou;Nigeria:Chiamaka Okafor;Rwanda:Diane Uwimana;São Tomé and Príncipe:Catarina Lima;Senegal:Ndeye Fall;Seychelles:Alyssa Morel;Sierra Leone:Isatu Kamara;Somalia:Hodan Abdi;South Africa:Zanele Mokoena;South Sudan:Nyakim Deng;Sudan:Rania Osman;Tanzania:Neema Mwakalinga;Togo:Akossiwa Lawson;Tunisia:Ines Ben Youssef;Uganda:Patricia Nakato;Zambia:Chipo Phiri;Zimbabwe:Tariro Moyo",
+"North America & Caribbean":"Antigua and Barbuda:Alisha Joseph;Bahamas:Gabrielle Rolle;Barbados:Kiara Clarke;Belize:Samantha Young;Canada:Charlotte Bennett;Costa Rica:Valentina Morales;Cuba:Daniela Rodriguez;Dominica:Janelle Charles;Dominican Republic:Camila Reyes;El Salvador:Sofia Martinez;Grenada:Tiana Roberts;Guatemala:Isabella Castillo;Haiti:Marie-Louise Pierre;Honduras:Andrea Flores;Jamaica:Aaliyah Grant;Mexico:Renata Sanchez;Nicaragua:Lucia Herrera;Panama:Gabriela Mendoza;Saint Kitts and Nevis:Amara Williams;Saint Lucia:Danielle Augustin;Saint Vincent and the Grenadines:Jada Thomas;Trinidad and Tobago:Maya Williams;United States:Madison Carter",
+"South America":"Argentina:Martina Fernandez;Bolivia:Camila Quispe;Brazil:Isadora Oliveira;Chile:Emilia Valentina;Colombia:Valeria Montoya;Ecuador:Daniela Andrade;Guyana:Anya Persaud;Paraguay:Sofia Benitez;Peru:Alessandra Flores;Suriname:Kiara Jharap;Uruguay:Lucia Pereira;Venezuela:Isabella Mendoza",
+"Oceania":"Australia:Olivia Bennett;Fiji:Mereia Vakalalabure;Kiribati:Nei Tiare;Marshall Islands:Lani Kabua;Micronesia:Alisa Mori;Nauru:Eileen Detenamo;New Zealand:Amelia Thompson;Palau:Rina Ucherbelau;Papua New Guinea:Yvonne Kila;Samoa:Mele Tupuola;Solomon Islands:Laisa Wale;Tonga:Lupe Finau;Tuvalu:Teuila Fale;Vanuatu:Marie-Rose Tari"};
+const FIX={"Bosnia and Herzegovina":"BA","Myanmar":"MM","Palestine":"PS","Republic of the Congo":"CG","Democratic Republic of the Congo":"CD","Côte d'Ivoire":"CI","Cabo Verde":"CV","São Tomé and Príncipe":"ST","Turkey":"TR","Antigua and Barbuda":"AG","Saint Kitts and Nevis":"KN","Saint Lucia":"LC","Saint Vincent and the Grenadines":"VC","Trinidad and Tobago":"TT"};
+const dn=new Intl.DisplayNames(["en"],{type:"region"}),AZ="ABCDEFGHIJKLMNOPQRSTUVWXYZ",ISO={};
+for(const a of AZ)for(const b of AZ){const n=dn.of(a+b);if(n!==a+b&&!ISO[n])ISO[n]=a+b}
+const flag=c=>{const i=FIX[c]||ISO[c];return i?String.fromCodePoint(...[...i].map(x=>127397+x.charCodeAt(0))):"🏳️"};
+let no=0;
+const ALL=Object.entries(RAW).flatMap(([cont,s])=>s.split(";").map(x=>{const [c,n]=x.split(":");no++;return{id:no,no:"#"+String(no).padStart(3,"0"),c,n,cont,flag:flag(c),base:(no*137)%900+100}}));
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+function useStore(k,d){const [v,set]=useState(()=>load(k,d));
+ useEffect(()=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}},[v]);
+ useEffect(()=>{const f=e=>{if(e.key===k&&e.newValue){if(e.newValue!==JSON.stringify(load(k,d)))return;set(JSON.parse(e.newValue))}};addEventListener("storage",f);return()=>removeEventListener("storage",f)},[]);
+ return[v,set]}
+const hash=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,"0")).join("");
+function I({n,s=18}){const r=useRef();useEffect(()=>{const el=lucide.createElement(lucide[n]);el.setAttribute("width",s);el.setAttribute("height",s);r.current.replaceChildren(el)},[n]);return <span ref={r} className="inline-flex align-middle" aria-hidden="true"/>}
+const hue=c=>(c.id*47)%360;
+const Avatar=({c,cls="aspect-[4/5] text-6xl"})=><div className={"av relative grid place-items-center rounded-t-full rounded-b-xl font-bold "+cls} style={{fontFamily:"Cormorant Garamond",background:`linear-gradient(165deg,hsl(${hue(c)} 40% 35%),#06231B 80%)`,boxShadow:"inset 0 0 0 1px #D4AF37"}}>{c.n.split(" ").map(w=>w[0]).slice(0,2).join("")}<span className="absolute bottom-1 right-2 text-3xl">{c.flag}</span></div>;
+const Sec=({id,t,v,children})=><section id={id} className="max-w-6xl mx-auto px-4 py-16"><h2 className="text-4xl md:text-5xl text-center text-[#F3E5AB]">{t}</h2><p className="text-center opacity-70 mb-10">{v}</p>{children}</section>;
+const Modal=({close,children,wide})=>{useEffect(()=>{const f=e=>e.key==="Escape"&&close();addEventListener("keydown",f);return()=>removeEventListener("keydown",f)},[]);return <div className="fixed inset-0 z-50 bg-black/80 grid place-items-center p-4 overflow-auto" onClick={e=>e.target===e.currentTarget&&close()}><div role="dialog" aria-modal="true" className={"g rounded-3xl p-6 w-full relative overflow-auto "+(wide?"max-w-2xl":"max-w-md")} style={{maxHeight:"90vh"}}><button className="absolute right-4 top-4" aria-label="Close" onClick={close}><I n="X"/></button>{children}</div></div>};
+
+function Auth({msg,users,setUsers,done,close}){
+ const [reg,setReg]=useState(false),[f,setF]=useState({}),[err,setErr]=useState("");
+ const inp=(k,p,t="text")=><input required type={t} placeholder={p} aria-label={p} minLength={k==="pw"?6:undefined} value={f[k]||""} onChange={e=>setF({...f,[k]:e.target.value})}/>;
+ const submit=async e=>{e.preventDefault();const id=f.id.trim().toLowerCase(),h=await hash(f.pw),u=users[id];
+  if(reg){if(u)return setErr("This account already exists.");setUsers({...users,[id]:{name:f.name,country:f.country,h}});done(id)}
+  else if(u&&u.h===h)done(id);else setErr("Wrong details or account not registered.")};
+ const google=()=>{const id="google.demo@example.com";setUsers({...users,[id]:users[id]||{name:"Google Guest",country:"Vietnam"}});done(id)};
+ return <Modal close={close}><h3 className="text-3xl mb-2">Welcome</h3>{msg&&<p className="text-[#F3E5AB] mb-3">{msg}</p>}
+  <div className="flex gap-2 mb-4">{["Sign In","Sign Up"].map((t,i)=><button key={t} className={"b flex-1 "+(reg==!!i?"on":"")} onClick={()=>{setReg(!!i);setErr("")}}>{t}</button>)}</div>
+  <form onSubmit={submit} className="space-y-3">{reg&&inp("name","Full name")}{inp("id",reg?"Email":"Email or phone number",reg?"email":"text")}{reg&&inp("country","Country")}{inp("pw","Password (6+ characters)","password")}
+  <p role="alert" className="text-red-300 text-sm">{err}</p><button className="b on w-full">{reg?"Create account":"Sign In"}</button></form>
+  {!reg&&<button className="b w-full mt-3" onClick={google}>Continue with Google (simulated)</button>}
+  <p className="text-xs opacity-60 mt-3">Demo only: data stays in this browser. Do not use a real password. Bot protection (Turnstile) is a placeholder.</p></Modal>}
+
+const TIERS=[["Royal VVIP Table",["Front-row table","Gala dinner","Meet the Top 6","Red carpet"]],["VIP Gold",["Central seating","Cocktail reception","Red carpet"]],["Grandstand Silver",["Reserved grandstand seat","Souvenir gift"]],["Global Fanzone",["Fan cheering zone","Giant screen"]]];
+const QR=({code})=>{let h=[...code].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);return <svg viewBox="-1 -1 23 23" className="w-32 bg-white mx-auto" role="img" aria-label="Simulated QR code">{Array.from({length:441},(_,i)=>{const x=i%21,y=i/21|0;h=(h*1103515245+12345)>>>0;const fx=x<7?x:x-14,fy=y<7?y:y-14;const finder=(x<7&&(y<7||y>13))||(x>13&&y<7);const on=finder?Math.max(Math.abs(fx-3),Math.abs(fy-3))!==2:(h>>16)&1;return on?<rect key={i} x={x} y={y} width="1" height="1"/>:null})}</svg>};
+function Ticket({tier,close,add}){
+ const [f,setF]=useState({tier,qty:1,name:"",email:""}),[t,setT]=useState(null);
+ const set=k=>e=>setF({...f,[k]:e.target.value});
+ return <Modal close={close}>{t?<div className="text-center space-y-2"><p className="text-[#D4AF37]">E-Ticket (simulated) · 3 March 2027, 20:00 GMT+7</p><h3 className="text-3xl">{t.tier}</h3><p>{t.name} · {t.qty} ticket(s)</p><QR code={t.code}/><p className="font-semibold tracking-widest">{t.code}</p></div>:
+ <form className="space-y-3" onSubmit={e=>{e.preventDefault();const x={...f,code:"MEC26-"+Math.random().toString(36).slice(2,8).toUpperCase()};add(x);setT(x)}}>
+ <h3 className="text-3xl">Ticket RSVP</h3><select aria-label="Ticket tier" value={f.tier} onChange={set("tier")}>{TIERS.map(x=><option key={x[0]}>{x[0]}</option>)}</select>
+ <input type="number" min="1" max="10" required aria-label="Quantity" value={f.qty} onChange={set("qty")}/><input required placeholder="Recipient name" value={f.name} onChange={set("name")}/><input required type="email" placeholder="Recipient email" value={f.email} onChange={set("email")}/><button className="b on w-full">Issue E-Ticket</button></form>}</Modal>}
+
+const FINALE=new Date("2027-03-03T13:00:00Z"),URL0=location.origin+location.pathname;
+const GCAL="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Miss Eco-Culture International 2026 Grand Finale")+"&dates=20270303T130000Z/20270303T160000Z";
+const ICS=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//MECI//EN","BEGIN:VEVENT","UID:meci-finale-2027","DTSTAMP:20261229T000000Z","DTSTART:20270303T130000Z","DTEND:20270303T160000Z","SUMMARY:Miss Eco-Culture International 2026 Grand Finale","END:VEVENT","END:VCALENDAR"].join("\r\n");
+async function save(filename,data){const d=await window.claude?.use("downloads");if(d)return d.save({filename,data});const a=document.createElement("a");a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));a.download=filename;document.body.appendChild(a);a.click();a.remove()}
+function Share({c}){const [msg,setMsg]=useState(""),u=URL0+"#c-"+c.id,e=encodeURIComponent(u),t=encodeURIComponent("Vote for "+c.n+" ("+c.c+")");
+ return <div className="flex flex-wrap gap-2 justify-center text-sm"><button className="b" onClick={()=>navigator.clipboard.writeText(u).then(()=>setMsg("Link copied"),()=>setMsg(u))}>Copy Link</button>{[["Facebook","https://www.facebook.com/sharer/sharer.php?u="+e],["X","https://twitter.com/intent/tweet?url="+e+"&text="+t],["Threads","https://www.threads.net/intent/post?text="+t+"%20"+e],["WhatsApp","https://wa.me/?text="+t+"%20"+e]].map(([n,h])=><a key={n} className="b" href={h} target="_blank" rel="noopener">{n}</a>)}<p role="status" className="w-full break-all">{msg}</p></div>}
+function Poster(){const ref=useRef(),[img,setImg]=useState(null),[who,setWho]=useState(""),[msg,setMsg]=useState("");
+ useEffect(()=>{const x=ref.current.getContext("2d");x.fillStyle="#06231B";x.fillRect(0,0,1080,1350);if(img){const k=Math.max(1080/img.width,1350/img.height);x.drawImage(img,(1080-img.width*k)/2,0,img.width*k,img.height*k)}x.fillStyle="rgba(7,9,8,.8)";x.fillRect(0,1130,1080,220);x.strokeStyle="#D4AF37";x.lineWidth=16;x.strokeRect(24,24,1032,1302);x.textAlign="center";x.fillStyle="#F3E5AB";x.font="600 44px Georgia";x.fillText("MISS ECO-CULTURE INTERNATIONAL",540,1210,980);x.font="40px Georgia";x.fillText(who?"I Voted For "+who:"Grand Finale · 3 March 2027",540,1280,980)},[img,who]);
+ const pick=e=>{const f=e.target.files[0];if(!f)return;const i=new Image();i.onload=()=>setImg(i);i.src=URL.createObjectURL(f)};
+ return <div className="grid md:grid-cols-2 gap-6 items-center"><div className="space-y-3"><input type="file" accept="image/*" aria-label="Upload your photo" onChange={pick}/><select aria-label="Contestant on frame" value={who} onChange={e=>setWho(e.target.value)}><option value="">Official supporter frame</option>{ALL.map(c=><option key={c.id}>{c.n}</option>)}</select><button className="b on" onClick={()=>ref.current.toBlob(b=>save("meci-supporter.png",b).then(()=>setMsg("Saved"),()=>setMsg("Download was not completed.")))}>Download PNG</button><p role="status">{msg}</p></div><canvas ref={ref} width="1080" height="1350" className="w-full max-w-xs mx-auto rounded-xl"/></div>}
+const HALL=[["MISS ECO-CULTURE INTERNATIONAL 2025",169,"True beauty is what we leave to the Earth.","Urban-fringe forest restoration."],["1ST RUNNER-UP",47,"Culture is our root, nature our breath.","Championing sustainable weaving villages."],["2ND RUNNER-UP",138,"Every drop of water is a promise.","Clean water for communities."],["3RD RUNNER-UP",32,"Healthy seas, thriving villages.","Coastal clean-ups."],["4TH RUNNER-UP",182,"Small actions, wide ripples.","Coral reef conservation education."],["5TH RUNNER-UP",161,"Music and heritage connect us.","Preserving musical heritage."]];
+
+const DICT={
+en:"Home|The Pageant|Hall of Fame|Contestants|Live Voting|Sponsors|Tickets|Sign In / Sign Up|Vote (Free)|Profile|Search|Load More",
+vi:"Trang chủ|Cuộc thi|Đại sảnh danh vọng|Thí sinh|Bình chọn|Nhà tài trợ|Vé|Đăng nhập / Đăng ký|Bình chọn (Miễn phí)|Hồ sơ|Tìm kiếm|Xem thêm",
+es:"Inicio|El certamen|Salón de la fama|Concursantes|Votación|Patrocinadores|Entradas|Entrar / Registrarse|Votar (gratis)|Perfil|Buscar|Ver más",
+fr:"Accueil|Le concours|Panthéon|Candidates|Vote en direct|Partenaires|Billets|Connexion / Inscription|Voter (gratuit)|Profil|Rechercher|Voir plus",
+pt:"Início|O concurso|Galeria da fama|Candidatas|Votação|Patrocinadores|Ingressos|Entrar / Cadastrar|Votar (grátis)|Perfil|Buscar|Ver mais",
+de:"Start|Der Wettbewerb|Ruhmeshalle|Kandidatinnen|Abstimmung|Sponsoren|Tickets|Anmelden / Registrieren|Abstimmen (gratis)|Profil|Suchen|Mehr laden",
+it:"Home|Il concorso|Albo d’oro|Concorrenti|Voto in diretta|Sponsor|Biglietti|Accedi / Registrati|Vota (gratis)|Profilo|Cerca|Carica altro",
+ru:"Главная|Конкурс|Зал славы|Участницы|Голосование|Спонсоры|Билеты|Войти / Регистрация|Голосовать|Профиль|Поиск|Ещё",
+zh:"首页|赛事|名人堂|参赛佳丽|实时投票|赞助商|门票|登录 / 注册|免费投票|简介|搜索|加载更多",
+ja:"ホーム|大会|殿堂|出場者|投票|スポンサー|チケット|ログイン / 登録|無料投票|プロフィール|検索|もっと見る",
+ko:"홈|대회|명예의 전당|참가자|실시간 투표|후원사|티켓|로그인 / 가입|무료 투표|프로필|검색|더 보기",
+th:"หน้าแรก|การประกวด|หอเกียรติยศ|ผู้เข้าประกวด|โหวตสด|ผู้สนับสนุน|บัตร|เข้าสู่ระบบ / สมัคร|โหวตฟรี|ประวัติ|ค้นหา|ดูเพิ่มเติม",
+ar:"الرئيسية|المسابقة|قاعة المشاهير|المتسابقات|التصويت المباشر|الرعاة|التذاكر|دخول / تسجيل|صوّت مجانًا|الملف|بحث|المزيد",
+he:"בית|התחרות|היכל התהילה|מתמודדות|הצבעה|נותני חסות|כרטיסים|כניסה / הרשמה|הצבעה בחינם|פרופיל|חיפוש|עוד",
+fa:"خانه|مسابقه|تالار افتخارات|شرکت‌کنندگان|رأی‌گیری زنده|حامیان|بلیت|ورود / ثبت‌نام|رأی رایگان|نمایه|جستجو|بیشتر",
+hi:"होम|प्रतियोगिता|हॉल ऑफ़ फ़ेम|प्रतियोगी|लाइव वोटिंग|प्रायोजक|टिकट|साइन इन / साइन अप|मुफ़्त वोट|प्रोफ़ाइल|खोजें|और देखें",
+id:"Beranda|Kontes|Galeri Kehormatan|Peserta|Voting Langsung|Sponsor|Tiket|Masuk / Daftar|Vote (Gratis)|Profil|Cari|Muat lagi",
+tr:"Ana sayfa|Yarışma|Onur Salonu|Yarışmacılar|Canlı Oylama|Sponsorlar|Biletler|Giriş / Kayıt|Oy ver (ücretsiz)|Profil|Ara|Daha fazla"};
+const LANGS="es:AR BO CL CO CR CU DO EC SV GT HN MX NI PA PY PE ES UY VE GQ;fr:FR MC BJ BF BI CM CF TD KM CG CD CI DJ GA GN ML NE SN TG HT LU BE MG;pt:PT BR AO MZ CV GW ST TL;ar:DZ BH EG IQ JO KW LB LY MR MA OM PS QA SA SD SY TN AE YE;de:DE AT LI CH;ru:RU BY;zh:CN TW;it:IT SM VA;ko:KR KP;vi:VN;ja:JP;th:TH;he:IL;fa:IR;hi:IN;id:ID;tr:TR;bn:BD;dz:BT;ms:BN MY;km:KH;el:CY GR;ka:GE;kk:KZ;ky:KG;lo:LA;dv:MV;mn:MN;my:MM;ne:NP;ur:PK;fil:PH;si:LK;tg:TJ;tk:TM;uz:UZ;sq:AL;ca:AD;nl:NL SR;bs:BA;bg:BG;hr:HR;cs:CZ;da:DK;et:EE;fi:FI;hu:HU;is:IS;lv:LV;lt:LT;mt:MT;ro:MD RO;sr:ME RS;mk:MK;no:NO;pl:PL;sk:SK;sl:SI;sv:SE;uk:UA;hy:AM;az:AZ;sw:KE TZ;am:ET;so:SO;ti:ER;rw:RW".split(";").map(x=>x.split(":"));
+const langOf=c=>{const i=FIX[c.c]||ISO[c.c];return LANGS.find(x=>x[1].split(" ").includes(i))?.[0]||"en"};
+const lname=l=>new Intl.DisplayNames(["en"],{type:"language"}).of(l);
+let L=DICT.en.split("|");
+const pick=(a,c,k)=>a[(c.id*k+c.n.length)%a.length];
+const JOBS=[["Environmental Science","field researcher"],["Architecture","sustainable designer"],["International Relations","youth programme officer"],["Public Health","community health educator"],["Journalism","documentary storyteller"],["Business","social entrepreneur"],["Fine Arts","cultural curator"]];
+const PROJ=[["Blue Shores","plastic waste harming waterways","monthly clean-ups and refill stations","10 tonnes of waste diverted"],["Living Roots","loss of native tree cover","community nurseries and school planting days","20,000 native seedlings"],["Woven Futures","fading craft skills and textile waste","artisan apprenticeships using reclaimed fibre","150 trained artisans"],["Clear Water","unequal access to safe water","filter distribution and hygiene workshops","40 villages reached"],["Green Table","food waste and soil decline","school gardens and composting hubs","60 school gardens"],["Story Keepers","endangered oral traditions","youth-led recording of elders’ stories","500 archived stories"]];
+function Profile({c}){const [imp,setImp]=useState(false),[job,role]=pick(JOBS,c,3),[pn,prob,plan,goal]=pick(PROJ,c,5),h=168+(c.id*7)%15,len=v=>imp?Math.floor(Math.round(v/2.54)/12)+"'"+Math.round(v/2.54)%12+'"':v+" cm",in_=v=>imp?Math.round(v/2.54)+" in":v+" cm";
+ const lang=[...new Set([lname(langOf(c)),"English"])].join(", "),age=19+(c.id*11)%9;
+ const sec=(t,x)=><section><h4 className="text-[#D4AF37] text-xl" style={{fontFamily:"Cormorant Garamond"}}>{t}</h4><div>{x}</div></section>;
+ return <div className="space-y-4 text-sm"><p className="text-xs opacity-70">Sample profile: everything below except name, country and number is placeholder, pending verified information.</p>
+ {sec("Biography",`${c.n}, ${age}, represents ${c.c}. A ${role} with a background in ${job}, she joined the 2026 season to connect cultural pride with practical environmental action. Her project, ${pn}, grew from volunteering on ${prob}. She hopes to use the international stage to bring partners, mentors and young volunteers to the work.`)}
+ {sec("Cultural heritage",`She plans to present the traditions of ${c.c} through its dress, crafts, food and stories, working with local makers so that the people behind each tradition are credited.`)}
+ {sec("Education & profession",`${job} studies; currently a ${role}.`)}{sec("Languages",lang)}
+ {sec("Height & measurements",<><p>Height {len(h)} · {[82+c.id%7,60+c.id%6,88+c.id%8].map(in_).join(" / ")}</p><button className="b text-xs" onClick={()=>setImp(!imp)}>Show {imp?"cm":"ft/in"}</button></>)}
+ {sec("Eco-Culture Advocacy: "+pn,<ul className="list-disc ps-5"><li>Problem: {prob} in her community.</li><li>Action plan: {plan}.</li><li>Target impact: {goal} within two years.</li></ul>)}
+ {sec("Q&A spotlight",<><p><b>What does beauty mean to you?</b> {pick(["Caring for what outlives us.","Courage to protect what you love.","Kindness made visible."],c,7)}</p><p><b>First step as titleholder?</b> Listen to communities, then scale {pn} with them.</p></>)}
+ <div className="aspect-video rounded-xl grid place-items-center border border-[#D4AF37]/40">▶ Intro video coming soon</div>
+ {sec("Share preview",<div className="g rounded-xl p-3"><b>{c.flag} {c.n} · {c.c}</b><p>Vote free for {c.no} · {pn} · Grand Finale 3 March 2027</p></div>)}</div>}
+const BIO=[["Environmental policy","policy analyst","12,000 trees planted","35 community groups"],["Cultural studies","heritage educator","18 craft villages supported","420 artisans trained"],["Public health","water access coordinator","26 communities reached","9,000 people served"],["Marine science","coastal programme lead","48 beach clean-ups","14 tonnes of waste removed"],["Education","conservation teacher","70 school workshops","5,500 students"],["Ethnomusicology","arts project manager","300 songs archived","22 youth ensembles"]];
+function Legend({i,c,title,qt,legacy}){const [study,job,m1,m2]=BIO[i];const sec=(t,x)=><section><h4 className="text-[#D4AF37] text-xl">{t}</h4>{x}</section>;
+ return <div className="space-y-4 text-sm"><h3 className="text-3xl">{c.n}</h3><p>{title} · {c.c}</p><p className="text-xs opacity-70">Sample editorial content. Replace with verified records before launch.</p>
+ {sec("Biography",<p>{c.n} arrived in the 2025 season with a clear purpose: to show that culture and nature are protected together. Trained in {study.toLowerCase()} and working as a {job}, she built her campaign around listening first, then bringing local people, schools and partners into one plan. Colleagues describe a calm speaker who prefers field visits to speeches.</p>)}
+ {sec("Education & career",<p>{study}; {job}.</p>)}{sec("Languages",<p>{[...new Set([lname(langOf(c)),"English"])].join(", ")}</p>)}
+ {sec("Crowning moment",<p>On finale night she was named {title.toLowerCase()}, and dedicated the moment to the communities behind her advocacy.</p>)}
+ {sec("Advocacy impact report",<><p>{legacy}</p><p><b>{m1}</b> · <b>{m2}</b></p></>)}
+ {sec("Reign timeline",<ol className="list-decimal ps-5"><li>Q1: community listening tour</li><li>Q2: pilot programme launched</li><li>Q3: partner and school network formed</li><li>Q4: results shared and handover planned</li></ol>)}
+ <blockquote className="text-2xl italic">“{qt}”</blockquote>
+ <div className="grid grid-cols-3 gap-2">{["Crowning","Field work","Heritage"].map(g=><div key={g} className="g aspect-[3/4] rounded-xl grid place-items-end p-2">{g} photo</div>)}</div></div>}
+function Locale({cur,set,close}){const [q,setQ]=useState("");return <Modal close={close}><h3 className="text-2xl mb-3">Country & language</h3><input aria-label="Search country or language" placeholder="Search country or language" value={q} onChange={e=>setQ(e.target.value)}/><button className="b my-2" onClick={()=>set("en")}>English (default)</button>{ALL.filter(c=>(c.c+" "+lname(langOf(c))).toLowerCase().includes(q.toLowerCase())).map(c=>{const l=langOf(c);return <button key={c.id} className="flex justify-between w-full py-2 text-sm" onClick={()=>set(DICT[l]?l:"en")}><span>{c.flag} {c.c}</span><span className="opacity-70">{lname(l)}{DICT[l]?(l===cur?" ✓":""):" → English"}</span></button>})}</Modal>}
+const POL={"Contact us":"Write to the desks listed in the Contact Us section.","How to Vote & Condition":"Sign in, then press Vote. Voting is free: 5 votes per account per day. This demo stores votes in your browser only.","Term of Use & Privacy Policy":"Draft placeholder. This demo keeps account, vote and ticket data in your browser only. Final legal text is pending.","Cookies Policy":"Draft placeholder. This demo uses browser local storage to remember your settings and activity.","Data Subject Rights Request":"To access or erase demo data, clear this site's data in your browser. A formal request channel is pending."};
+function Footer(){const [m,setM]=useState(null),[mail,setMail]=useState(""),[ok,setOk]=useState(false);
+ const ic=[["Facebook","https://www.facebook.com","M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z"],["X","https://x.com","M3 3h5l4.500 6 5-6h3l-6.600 8L21 21h-5l-4.800-6.400L6 21H3l6.800-8.200z"],["TikTok","https://www.tiktok.com","M13 2h4c.3 2.600 2 4.300 4 4.600v4c-1.500 0-2.800-.500-4-1.300V16a6 6 0 1 1-6-6h1v4h-1a2 2 0 1 0 2 2z"],["Instagram","https://www.instagram.com","M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 5.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"],["YouTube","https://www.youtube.com","M4 5h16a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zm6 3.500v7l6-3.500z"]];
+ const H=({children})=><h3 className="ft-gold text-2xl md:text-3xl uppercase">{children}</h3>;
+ return <footer className="ft px-5 py-12">
+  <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center items-start">
+   <div><H>Follow more <b>Eco-Culture</b> experiences</H><div className="flex justify-center gap-5 mt-6">{ic.map(([n,h,d])=><a key={n} href={h} target="_blank" rel="noopener" aria-label={n}><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path fillRule="evenodd" d={d}/></svg></a>)}</div></div>
+   <div><H><b>Miss Eco-Culture</b> Boutique & Heritage</H><a className="block mt-6 text-xl break-words" href="https://WWW.MISSECOCULTURE.ORG" target="_blank" rel="noopener">WWW.MISSECOCULTURE.ORG</a></div>
+   <div><H>Become <b>Eco-Culture</b> Family</H><p className="ft-gold text-lg mt-1">Become Eco-Culture Family to get more Experiences and Benefits</p><button className="ft-btn mt-4" onClick={()=>{setOk(false);setM("sub")}}>SUBSCRIBE</button></div>
+  </div>
+  <h3 className="text-center text-3xl mt-10 mb-6">CONTACT US</h3>
+  <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 text-center md:text-left text-lg">{[[<>Talent Appearance:</>,"Global Delegate Office","talent"],[<>Become an <span style={{color:"#C9B37E"}}>ECO-CULTURE</span> Licensee:</>,"International Licensing Desk","license"],[<>Sponsor & Brand Partnership:</>,"Partnerships & Sustainability","sponsors"]].map(([t,d,e])=><div key={e}><b>{t}</b><p>{d}</p><a className="break-all" href={"mailto:"+e+"@missecoculture.org"}>{e}@missecoculture.org</a></div>)}</div>
+  <div className="flex flex-wrap justify-center gap-x-10 gap-y-3 mt-9 text-lg">{Object.keys(POL).map(k=><button key={k} className="underline underline-offset-4 decoration-white/20" onClick={()=>setM(k)}>{k}</button>)}</div>
+  <p className="text-center text-sm uppercase mt-9">All rights reserved © Miss Eco-Culture International Organization</p>
+  {m&&<Modal close={()=>setM(null)}>{m==="sub"?<form className="space-y-3" onSubmit={e=>{e.preventDefault();try{localStorage.setItem("mec_sub",mail)}catch{}setOk(true)}}><h3 className="text-2xl">Join the family</h3><input type="email" required aria-label="Email" placeholder="Your email" value={mail} onChange={e=>setMail(e.target.value)}/><button className="b on w-full">Subscribe</button><p role="status">{ok?"Saved in this browser (demo). No email will be sent.":""}</p></form>:<><h3 className="text-2xl mb-3 pe-8">{m}</h3><p>{POL[m]}</p></>}</Modal>}
+ </footer>}
+function App(){
+ const [users,setUsers]=useStore("mec_users",{}),[me,setMe]=useStore("mec_me",null),[votes,setVotes]=useStore("mec_votes",{}),[used,setUsed]=useStore("mec_used",{}),[hist,setHist]=useStore("mec_history",[]),[tickets,setTickets]=useStore("mec_tickets",[]);
+ const [auth,setAuth]=useState(null),[prof,setProf]=useState(null),[tk,setTk]=useState(null),[toast,setToast]=useState(""),[cont,setCont]=useState("All"),[q,setQ]=useState(""),[page,setPage]=useState(1),[quote,setQuote]=useState(null),[now,setNow]=useState(Date.now());
+ useEffect(()=>{const t=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(t)},[]);
+ useEffect(()=>{if(!toast)return;const t=setTimeout(()=>setToast(""),2800);return()=>clearTimeout(t)},[toast]);
+ const [fav,setFav]=useStore("mec_fav",[]),[theme,setTheme]=useStore("mec_theme",matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"),[hc,setHc]=useStore("mec_contrast",false),[size,setSize]=useStore("mec_size",100),[frozen,setFrozen]=useStore("mec_frozen",null),[log,setLog]=useStore("mec_audit",[]);
+ const [find,setFind]=useState(null),[prog,setProg]=useState(0),[cal,setCal]=useState(""),last=useRef(0);
+ useEffect(()=>{const h=document.documentElement;h.classList.toggle("light",theme==="light");h.classList.toggle("hc",hc);h.style.fontSize=size+"%"},[theme,hc,size]);
+ useEffect(()=>{const k=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();setFind("")}},sc=()=>setProg(scrollY/(document.documentElement.scrollHeight-innerHeight)*100),hs=()=>{const m=location.hash.match(/^#c-(\d+)$/);if(m&&ALL[m[1]-1])setProf(ALL[m[1]-1])};hs();addEventListener("keydown",k);addEventListener("scroll",sc);addEventListener("hashchange",hs);return()=>{removeEventListener("keydown",k);removeEventListener("scroll",sc);removeEventListener("hashchange",hs)}},[]);
+ const star=id=>fav.includes(id)?setFav(fav.filter(x=>x!==id)):fav.length<10?setFav([...fav,id]):setToast("Your shortlist holds up to 10.");
+ const audit=a=>setLog(l=>[new Date().toISOString()+" "+a,...l].slice(0,50));
+ const [loc,setLoc]=useStore("mec_lang","en"),[locOpen,setLocOpen]=useState(false),[leg,setLeg]=useState(null);
+ L=(DICT[loc]||DICT.en).split("|");
+ useEffect(()=>{const h=document.documentElement;h.lang=loc;h.dir=["ar","he","fa"].includes(loc)?"rtl":"ltr"},[loc]);
+ const user=me&&users[me],day=new Date().toDateString(),left=user?5-(used[me]?.day===day?used[me].n:0):0;
+ const total=c=>c.base+(votes[c.id]||0);
+ const vote=c=>{if(!user)return setAuth("Please sign in to vote for your favourite contestant");if(left<=0)return setToast("You have used all 5 votes today.");
+  if(Date.now()-last.current<1500)return setToast("Please wait a moment before voting again.");last.current=Date.now();audit("vote "+c.no);
+  setVotes(v=>({...v,[c.id]:(v[c.id]||0)+1}));setUsed({...used,[me]:{day,n:6-left}});setHist([...hist,{user:me,id:c.id,at:Date.now()}]);setToast(`+1 vote for ${c.n} ${c.flag}`)};
+ const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const list=ALL.filter(c=>(cont==="All"||(cont==="Favorites"?fav.includes(c.id):c.cont===cont))&&fold(c.n+" "+c.c+" "+c.no).includes(fold(q.trim())));
+ const count=c=>frozen?c.base+(frozen[c.id]||0):total(c),top=[...ALL].sort((a,b)=>count(b)-count(a)||a.id-b.id).slice(0,10),sum=ALL.reduce((s,c)=>s+count(c),0);
+ const diff=Math.max(0,FINALE-now);
+ const voteBtn=c=><button className="b on text-sm" disabled={user&&left<=0} onClick={()=>vote(c)}>{L[8]}</button>;
+ return <>
+ <div className="fixed left-0 top-0 h-1 bg-[#D4AF37] z-50" style={{width:prog+"%"}}/>
+ <div className="bg-[#D4AF37] text-[#06231B] text-center text-sm font-semibold px-3 py-2">Official Competition & Grand Finale: March 3, 2027 — Free Global Voting Now Open · {Math.floor(diff/864e5)}d {Math.floor(diff/36e5)%24}h {Math.floor(diff/6e4)%60}m {Math.floor(diff/1e3)%60}s</div>
+ <nav className="g sticky z-40 px-4 py-3 flex flex-wrap gap-x-4 gap-y-2 items-center text-sm" style={{top:"env(safe-area-inset-top,0px)"}}>
+  <b className="text-[#D4AF37] mr-auto"><I n="Crown"/> MECI 2026</b>
+  <div className="order-last md:order-none w-full md:w-auto flex gap-4 overflow-x-auto whitespace-nowrap">{[["home",L[0]],["pageant",L[1]],["hall",L[2]],["contestants",L[3]+" (195)"],["voting",L[4]],["sponsors",L[5]],["tickets",L[6]]].map(([h,t])=><a key={h} href={"#"+h} className="hover:text-[#D4AF37]">{t}</a>)}</div>
+  <span className="flex gap-3 items-center"><button aria-label="Country and language" onClick={()=>setLocOpen(true)}><I n="Globe"/> {loc.toUpperCase()}</button><button aria-label="Search (Ctrl+K)" onClick={()=>setFind("")}><I n="Search"/></button><button aria-label="Toggle light or dark mode" onClick={()=>setTheme(theme==="light"?"dark":"light")}><I n={theme==="light"?"Moon":"Sun"}/></button><button aria-label="Smaller text" onClick={()=>setSize(Math.max(90,size-10))}>A-</button><button aria-label="Default text size" onClick={()=>setSize(100)}>A</button><button aria-label="Larger text" onClick={()=>setSize(Math.min(130,size+10))}>A+</button><button aria-label="High contrast" aria-pressed={hc} onClick={()=>setHc(!hc)}><I n="Contrast"/></button></span>
+  {user?<span className="flex items-center gap-2"><span className="w-8 h-8 rounded-full on grid place-items-center font-bold">{user.name[0]}</span>{user.name} · {left}/5<button aria-label="Sign out" title="Sign out" onClick={()=>setMe(null)}><I n="LogOut"/></button></span>:<button className="b" onClick={()=>setAuth("")}>{L[7]}</button>}
+ </nav>
+ <header id="home" className="min-h-[85vh] grid place-content-center text-center px-4 py-16" style={{background:"radial-gradient(ellipse at 50% 20%,#0f4a38,#06231B 45%,#070908 80%)"}}>
+  <p className="text-[#D4AF37]">Miss Eco-Culture International 2026</p>
+  <h1 className="text-5xl md:text-8xl max-w-4xl mx-auto my-4 text-[#F3E5AB]">Beauty for the Earth – Culture for Humanity</h1>
+  <p className="opacity-80">Grand Finale · 3 March 2027</p>
+  <div className="flex justify-center gap-3 my-8">{[["Days",864e5,1e9],["Hours",36e5,24],["Minutes",6e4,60],["Seconds",1e3,60]].map(([l,u,m])=><div key={l} className="g rounded-2xl w-20 py-3"><div className="text-3xl tabular-nums">{Math.floor(diff/u)%m}</div><small>{l}</small></div>)}</div>
+  <div className="flex flex-wrap justify-center gap-3"><a className="b on" href="#contestants">Vote Now</a><a className="b" href="#tickets">Book Grand Finale Tickets</a></div>
+  <p className="mt-10 text-[#D4AF37]">195 Countries & Territories | 6 Continents | 100% Free Fair Voting</p>
+ </header>
+ <Sec id="pageant" t={L[1]} v="Honouring ambassadors who preserve cultural identity and protect the environment">
+  <ol className="grid md:grid-cols-5 gap-3">{[["National Costume","20 Feb 2027"],["Eco-Project Presentation","23 Feb 2027"],["Swimsuit & Evening Gown","26 Feb 2027"],["Preliminary Competition","28 Feb 2027"],["Grand Finale","3 Mar 2027"]].map(([a,b],i)=><li key={a} className="g rounded-2xl p-4"><span className="text-3xl text-[#D4AF37]">{i+1}</span><h3 className="text-xl">{a}</h3><p className="text-sm opacity-70">{b}</p></li>)}</ol></Sec>
+ <div className="text-center px-4 space-y-3"><p><b>Official showtime:</b> 3 March 2027, 20:00 GMT+7 (13:00 UTC)</p><p>Your local time: {new Intl.DateTimeFormat("en-US",{dateStyle:"full",timeStyle:"short",timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone}).format(FINALE)} ({Intl.DateTimeFormat().resolvedOptions().timeZone})</p><div className="flex gap-3 justify-center flex-wrap"><button className="b" onClick={()=>save("meci-finale.ics",ICS).then(()=>setCal("Calendar file saved."),()=>setCal("Download unavailable. Use Google Calendar."))}>Download .ics</button><a className="b" href={GCAL} target="_blank" rel="noopener">Google Calendar</a></div><p role="status">{cal}</p></div>
+ <Sec id="hall" t={L[2]+" 2025"} v="The 2025 titleholders">
+  <div className="grid grid-cols-2 md:grid-cols-5 gap-4">{HALL.map(([title,id,qt,legacy],i)=>{const c=ALL[id-1];return <div key={id} className={"g rounded-3xl p-4 text-center "+(i?"":"col-span-2 md:col-start-2 md:col-span-3 w-full max-w-sm mx-auto shadow-[0_0_60px_#D4AF3755]")}><Avatar c={c} cls={i?"aspect-[4/5] text-4xl":"aspect-[4/5] text-7xl"}/>{!i&&<I n="Crown" s={36}/>}<p className="text-[#D4AF37] text-xs mt-2">{title}</p><h3 className="text-2xl">{c.n}</h3><p className="text-xs uppercase">{c.c}</p><button className="b text-xs mt-3" onClick={()=>setQuote(quote===id?null:id)}>Legacy & quote</button> <button className="b on text-xs mt-2" onClick={()=>setLeg(i)}>Full profile</button>{quote===id&&<p className="text-sm mt-2">{legacy}<br/><em>“{qt}”</em><br/><small className="opacity-60">Sample text</small></p>}</div>})}</div></Sec>
+ <Sec id="contestants" t={L[3]} v="195 candidates of the 2026 season">
+  <div className="flex flex-wrap gap-2 justify-center mb-4">{["All",...Object.keys(RAW),"Favorites"].map(k=><button key={k} className={"b text-sm "+(cont===k?"on":"")} onClick={()=>{setCont(k);setPage(1)}}>{k} {k==="All"?195:k==="Favorites"?fav.length:ALL.filter(c=>c.cont===k).length}</button>)}</div>
+  <input aria-label="Search" placeholder={L[10]+" · #001"} value={q} onChange={e=>{setQ(e.target.value);setPage(1)}}/>
+  <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">{list.slice(0,page*24).map(c=><article key={c.id} className="g rounded-3xl p-3 text-center flex flex-col gap-1"><button className="self-end text-xl" aria-label={"Shortlist "+c.n} aria-pressed={fav.includes(c.id)} onClick={()=>star(c.id)}>{fav.includes(c.id)?"★":"☆"}</button><Avatar c={c}/><small className="text-[#D4AF37]">{c.no} · {c.cont}</small><h3 className="text-xl">{c.n}</h3><p className="text-sm mb-auto">{c.flag} {c.c}</p><button className="b text-sm" onClick={()=>setProf(c)}>{L[9]}</button>{voteBtn(c)}</article>)}</div>
+  {!list.length&&<p className="text-center mt-6">No contestants found. Try another search.</p>}
+  {page*24<list.length&&<div className="text-center mt-8"><button className="b" onClick={()=>setPage(page+1)}>{L[11]} ({list.length-page*24})</button></div>}</Sec>
+ <Sec id="voting" t={L[4]} v="Top 10 · Free voting · Starting counts are simulated">
+  <div className="g rounded-3xl p-5">{user?<div className="mb-4">{left}/5 votes left today<div className="flex gap-1 my-2">{[0,1,2,3,4].map(i=><i key={i} className={"h-2 flex-1 rounded "+(i<left?"bg-[#D4AF37]":"bg-white/10")}/>)}</div><button className="b text-xs" onClick={()=>setUsed({...used,[me]:null})}>Simulate Next Day Reset</button><p className="text-xs opacity-60 mt-2">You have cast {hist.filter(h=>h.user===me).length} votes.</p></div>:<p className="mb-4">Sign in to receive 5 free votes a day.</p>}
+  {top.map((c,i)=><div key={c.id} className="py-2"><div className="flex gap-3 items-center"><b className="w-6 text-[#D4AF37]">{i+1}</b><span className="flex-1">{c.flag} {c.n}</span><small>{count(c)} · {(count(c)/sum*100).toFixed(2)}%</small>{voteBtn(c)}</div><div className="h-1.5 bg-white/10 rounded mt-1"><div className="h-full rounded bg-[#D4AF37] transition-all" style={{width:count(c)/count(top[0])*100+"%"}}/></div></div>)}</div></Sec>
+ <div className="max-w-6xl mx-auto px-4"><details className="g rounded-2xl p-4"><summary>Admin demo controls</summary><button className="b my-3" onClick={()=>{setFrozen(frozen?null:{...votes});audit(frozen?"leaderboard unfrozen":"leaderboard frozen")}}>{frozen?"Unfreeze":"Freeze"} Leaderboard</button><ul className="text-xs max-h-40 overflow-auto">{log.map((l,i)=><li key={i}>{l}</li>)}</ul></details></div>
+ <Sec id="poster" t="Supporter Frame" v="Your photo stays on your device"><Poster/></Sec>
+ <Sec id="sponsors" t={L[5]} v="Illustrative partner names">
+  {[["Title Sponsor",["VERDANTÉ"]],["Diamond Partners",["AURELIA","MAISON LUMIÈRE"]],["Eco-Sustainability Partners",["GreenRoot","BlueTide","Terra Nova"]],["Official Media Partners",["GLOBE TV","Vogue of Nature","PEARL MEDIA"]]].map(([t,l],i)=><div key={t} className="text-center mb-6"><p className="opacity-60 mb-2">{t}</p><div className="flex flex-wrap justify-center gap-3">{l.map(n=><svg key={n} viewBox="0 0 220 60" className={"g rounded-xl fill-white/70 hover:fill-[#D4AF37] transition "+(i?"w-44":"w-80")} role="img" aria-label={n}><text x="110" y="39" textAnchor="middle" fontFamily="Cormorant Garamond" fontSize="24">{n}</text></svg>)}</div></div>)}</Sec>
+ <Sec id="tickets" t={L[6]} v="3 March 2027 · RSVP simulation, no payment">
+  <div className="grid md:grid-cols-4 gap-4">{TIERS.map(([t,p])=><div key={t} className="g rounded-3xl p-5 flex flex-col"><h3 className="text-2xl mb-3">{t}</h3><ul className="text-sm space-y-2 mb-5">{p.map(x=><li key={x}><I n="Check" s={14}/> {x}</li>)}</ul><button className="b mt-auto" onClick={()=>setTk(t)}>RSVP</button></div>)}</div>
+  {tickets.length>0&&<p className="mt-6 text-center text-sm">Your booking codes: {tickets.map(t=>t.code).join(", ")}</p>}</Sec>
+ <Sec id="help" t="Help & Architecture" v="Voting guide and production notes">
+  {[["How do I vote?","Sign in, then press Vote. You get 5 free votes a day."],["I cannot sign in","This demo keeps accounts in this browser only. Sign up again if storage was cleared. Real OTP is not connected."],["Production architecture","Next.js App Router (ISR/SSR, hreflang, JSON-LD Event, Person and NewsArticle) with per-contestant routes and Open Graph images. An isolated Voting Service enforces quotas server-side. PostgreSQL holds encrypted PII, RBAC and the audit log; Redis handles rate limits and counters. Cloudflare R2/CDN, Turnstile and Waiting Room protect peak traffic."],["4-phase rollout","1. Brand site and contestant profiles. 2. Accounts and secure voting, with load and security testing. 3. Live operations, media and contestant portals. 4. Finale night freeze, audit and archive."]].map(([q2,a])=><details key={q2} className="g rounded-2xl p-4 mb-2"><summary>{q2}</summary><p className="mt-2 text-sm">{a}</p></details>)}</Sec>
+ <Footer/>
+ {prof&&<Modal wide close={()=>setProf(null)}><div className="w-40 mx-auto"><Avatar c={prof}/></div><div className="text-center my-3 space-y-2"><h3 className="text-3xl">{prof.n}</h3><p>{prof.flag} {prof.c} · {prof.no}</p><span className="b text-xs inline-block">Active</span><div>{voteBtn(prof)} <button className="b text-sm" onClick={()=>star(prof.id)}>{fav.includes(prof.id)?"★ Shortlisted":"☆ Shortlist"}</button></div></div><Profile key={prof.id} c={prof}/><div className="mt-4"><Share c={prof}/></div></Modal>}
+ {leg!==null&&<Modal wide close={()=>setLeg(null)}><Legend i={leg} c={ALL[HALL[leg][1]-1]} title={HALL[leg][0]} qt={HALL[leg][2]} legacy={HALL[leg][3]}/></Modal>}
+ {locOpen&&<Locale cur={loc} close={()=>setLocOpen(false)} set={l=>{setLoc(l);setLocOpen(false)}}/>}
+ {find!==null&&<Modal close={()=>setFind(null)}><h3 className="text-2xl mb-3">Search</h3><input autoFocus aria-label="Global search" placeholder="Name, country or #number" value={find} onChange={e=>setFind(e.target.value)}/>{find.trim()&&ALL.filter(c=>fold(c.n+" "+c.c+" "+c.no+" "+lname(langOf(c))).includes(fold(find.trim()))).slice(0,8).map(c=><button key={c.id} className="block w-full text-left py-2" onClick={()=>{setFind(null);setProf(c)}}>{c.flag} {c.no} {c.n} · {c.c}</button>)}</Modal>}
+ {prog>15&&<a href="#home" aria-label="Back to top" className="g fixed right-4 bottom-4 z-40 rounded-full p-3"><I n="ArrowUp"/></a>}
+ {auth!==null&&<Auth msg={auth} users={users} setUsers={setUsers} close={()=>setAuth(null)} done={id=>{setMe(id);setAuth(null);setToast("Signed in. You can vote now!")}}/>}
+ {tk&&<Ticket tier={tk} close={()=>setTk(null)} add={t=>setTickets([...tickets,t])}/>}
+ {toast&&<div role="status" className="g fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] rounded-full px-6 py-3 text-[#F3E5AB] shadow-2xl">{toast}</div>}
+ </>}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body>
+</html>
